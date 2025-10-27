@@ -1,0 +1,13 @@
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/QualifierDemoApplication.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/config/PricingConfig.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/pricing/FlatPricingService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/pricing/PricingService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/qualifiers/Fast.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/qualifiers/Stripe.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/qualifiers/StripeFast.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/qualifiers/Tenant.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/service/PaymentService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/service/impl/PaypalFastPaymentService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/service/impl/StripeCheapPaymentService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/service/impl/StripeFastPaymentService.java
+/Users/vinodkumar/Downloads/qualifier-demo/src/main/java/com/codingkiddo/qualifierdemo/web/PaymentController.java
